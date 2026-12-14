@@ -1,0 +1,369 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ecore:EPackage xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0" name="MovieRentalDW" nsURI="urn:movie-rental:warehouse" nsPrefix="dw">
+  <eClassifiers xsi:type="ecore:EClass" name="fact_rental">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="rental_id" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_rental_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK" />
+        <details key="columnName" value="rental_id" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_rental_date_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="rental_date_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="rental_date_key" lowerBound="1" upperBound="1" eType="#//dim_date" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_return_date_key" lowerBound="0" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="return_date_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="return_date_key" lowerBound="0" upperBound="1" eType="#//dim_date" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_inventory_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="inventory_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="inventory_key" lowerBound="1" upperBound="1" eType="#//dim_inventory" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_customer_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="customer_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="customer_key" lowerBound="1" upperBound="1" eType="#//dim_customer" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_staff_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="staff_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="staff_key" lowerBound="1" upperBound="1" eType="#//dim_staff" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_store_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="store_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="store_key" lowerBound="1" upperBound="1" eType="#//dim_store" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_film_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="film_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="film_key" lowerBound="1" upperBound="1" eType="#//dim_film" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rental_count" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="returned_count" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="actual_days" lowerBound="0" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="expected_days" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="late_days" lowerBound="0" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="late_return_flag" lowerBound="0" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="fact_payment">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="payment_id" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_payment_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK" />
+        <details key="columnName" value="payment_id" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rental_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_payment_date_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="payment_date_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="payment_date_key" lowerBound="1" upperBound="1" eType="#//dim_date" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_customer_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="customer_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="customer_key" lowerBound="1" upperBound="1" eType="#//dim_customer" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_staff_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="staff_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="staff_key" lowerBound="1" upperBound="1" eType="#//dim_staff" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_store_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="store_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="store_key" lowerBound="1" upperBound="1" eType="#//dim_store" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_film_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="film_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="film_key" lowerBound="1" upperBound="1" eType="#//dim_film" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="amount_cents" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="payment_count" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="fact_inventory">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="snapshot_date_key,inventory_key" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_FK_snapshot_date_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK/FK" />
+        <details key="columnName" value="snapshot_date_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="snapshot_date_key" lowerBound="1" upperBound="1" eType="#//dim_date" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK/FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_FK_inventory_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK/FK" />
+        <details key="columnName" value="inventory_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="inventory_key" lowerBound="1" upperBound="1" eType="#//dim_inventory" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK/FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_film_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="film_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="film_key" lowerBound="1" upperBound="1" eType="#//dim_film" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="FK_store_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="columnName" value="store_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="store_key" lowerBound="1" upperBound="1" eType="#//dim_store" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="inventory_count" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rented_count" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="available_count" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="bridge_film_category">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="film_key,category_key" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_FK_film_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK/FK" />
+        <details key="columnName" value="film_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="film_key" lowerBound="1" upperBound="1" eType="#//dim_film" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK/FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_FK_category_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK/FK" />
+        <details key="columnName" value="category_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="category_key" lowerBound="1" upperBound="1" eType="#//dim_category" containment="false">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK/FK" />
+        <details key="diagramOnlyAssociation" value="true" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="allocation_weight" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="dim_date">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="date_key" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_date_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK" />
+        <details key="columnName" value="date_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="full_date" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="year" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="quarter" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="month" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="day" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="weekday" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="dim_customer">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="customer_key" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_customer_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK" />
+        <details key="columnName" value="customer_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="customer_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="full_name" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="city" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="country" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="active" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="dim_film">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="film_key" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_film_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK" />
+        <details key="columnName" value="film_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="film_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="title" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="language" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rental_duration" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rental_rate" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EDouble" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="length" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="rating" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="dim_store">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="store_key" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_store_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK" />
+        <details key="columnName" value="store_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="store_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="address" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="city" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="country" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="dim_staff">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="staff_key" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_staff_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK" />
+        <details key="columnName" value="staff_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="staff_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="full_name" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="store_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="dim_inventory">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="inventory_key" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_inventory_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK" />
+        <details key="columnName" value="inventory_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="inventory_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="dim_category">
+    <eAnnotations source="urn:movie-rental:relational">
+      <details key="primaryKey" value="category_key" />
+    </eAnnotations>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="PK_category_key" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" iD="true">
+      <eAnnotations source="urn:movie-rental:relational">
+        <details key="sqlRole" value="PK" />
+        <details key="columnName" value="category_key" />
+      </eAnnotations>
+    </eStructuralFeatures>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="category_id" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt" />
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" upperBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString" />
+  </eClassifiers>
+</ecore:EPackage>

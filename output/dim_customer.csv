@@ -1,0 +1,600 @@
+customer_key,customer_id,full_name,city,country,active
+1,1,MARY SMITH,Sasebo,Japan,1
+2,2,PATRICIA JOHNSON,San Bernardino,United States,1
+3,3,LINDA WILLIAMS,Athenai,Greece,1
+4,4,BARBARA JONES,Myingyan,Myanmar,1
+5,5,ELIZABETH BROWN,Nantou,Taiwan,1
+6,6,JENNIFER DAVIS,Laredo,United States,1
+7,7,MARIA MILLER,Kragujevac,Yugoslavia,1
+8,8,SUSAN WILSON,Hamilton,New Zealand,1
+9,9,MARGARET MOORE,Masqat,Oman,1
+10,10,DOROTHY TAYLOR,Esfahan,Iran,1
+11,11,LISA ANDERSON,Sagamihara,Japan,1
+12,12,NANCY THOMAS,Yamuna Nagar,India,1
+13,13,KAREN JACKSON,Osmaniye,Turkey,1
+14,14,BETTY WHITE,Citrus Heights,United States,1
+15,15,HELEN HARRIS,Bhopal,India,1
+16,16,SANDRA MARTIN,Southend-on-Sea,United Kingdom,0
+17,17,DONNA THOMPSON,Elista,Russian Federation,1
+18,18,CAROL GARCIA,Kaduna,Nigeria,1
+19,19,RUTH MARTINEZ,Kimberley,South Africa,1
+20,20,SHARON ROBINSON,Mardan,Pakistan,1
+21,21,MICHELLE CLARK,Tangail,Bangladesh,1
+22,22,LAURA RODRIGUEZ,Salé,Morocco,1
+23,23,SARAH LEWIS,Liepaja,Latvia,1
+24,24,KIMBERLY LEE,Córdoba,Argentina,1
+25,25,DEBORAH WALKER,Shikarpur,Pakistan,1
+26,26,JESSICA HALL,Città del Vaticano,Holy See (Vatican City State),1
+27,27,SHIRLEY ALLEN,Davao,Philippines,1
+28,28,CYNTHIA YOUNG,Munger (Monghyr),India,1
+29,29,ANGELA HERNANDEZ,Shimonoseki,Japan,1
+30,30,MELISSA KING,Lungtan,Taiwan,1
+31,31,BRENDA WRIGHT,Kamarhati,India,1
+32,32,AMY LOPEZ,Jhansi,India,1
+33,33,ANNA HILL,Alessandria,Italy,1
+34,34,REBECCA SCOTT,Kurashiki,Japan,1
+35,35,VIRGINIA GREEN,Toulouse,France,1
+36,36,KATHLEEN ADAMS,Arak,Iran,1
+37,37,PAMELA BAKER,Nanyang,China,1
+38,38,MARTHA GONZALEZ,Chisinau,Moldova,1
+39,39,DEBRA NELSON,Vila Velha,Brazil,1
+40,40,AMANDA CARTER,Nador,Morocco,1
+41,41,STEPHANIE MITCHELL,Yerevan,Armenia,1
+42,42,CAROLYN PEREZ,Pak Kret,Thailand,1
+43,43,CHRISTINE ROBERTS,Faaa,French Polynesia,1
+44,44,MARIE TURNER,Lipetsk,Russian Federation,1
+45,45,JANET PHILLIPS,Antofagasta,Chile,1
+46,46,CATHERINE CAMPBELL,Moscow,Russian Federation,1
+47,47,FRANCES PARKER,Juazeiro do Norte,Brazil,1
+48,48,ANN EVANS,Niznekamsk,Russian Federation,1
+49,49,JOYCE EDWARDS,Jedda,Saudi Arabia,1
+50,50,DIANE COLLINS,Omdurman,Sudan,1
+51,51,ALICE STEWART,Fontana,United States,1
+52,52,JULIE SANCHEZ,A Coruña (La Coruña),Spain,1
+53,53,HEATHER MORRIS,Nagareyama,Japan,1
+54,54,TERESA ROGERS,Iwakuni,Japan,1
+55,55,DORIS REED,Balašiha,Russian Federation,1
+56,56,GLORIA COOK,Papeete,French Polynesia,1
+57,57,EVELYN MORGAN,Vaduz,Liechtenstein,1
+58,58,JEAN BELL,Kuching,Malaysia,1
+59,59,CHERYL MURPHY,Mysore,India,1
+60,60,MILDRED BAILEY,Jaipur,India,1
+61,61,KATHERINE RIVERA,Basel,Switzerland,1
+62,62,JOAN COOPER,Saint Louis,United States,1
+63,63,ASHLEY RICHARDSON,Lincoln,United States,1
+64,64,JUDITH COX,Daxian,China,0
+65,65,ROSE HOWARD,Cayenne,French Guiana,1
+66,66,JANICE WARD,Malmö,Sweden,1
+67,67,KELLY TORRES,Xi´angtan,China,1
+68,68,NICOLE PETERSON,Shivapuri,India,1
+69,69,JUDY GRAY,Béchar,Algeria,1
+70,70,CHRISTINA RAMIREZ,al-Hawiya,Saudi Arabia,1
+71,71,KATHY JAMES,Baybay,Philippines,1
+72,72,THERESA WATSON,Taguig,Philippines,1
+73,73,BEVERLY BROOKS,Chiayi,Taiwan,1
+74,74,DENISE KELLY,Rio Claro,Brazil,1
+75,75,TAMMY SANDERS,Changhwa,Taiwan,1
+76,76,IRENE PRICE,Pavlodar,Kazakstan,1
+77,77,JANE BENNETT,Araçatuba,Brazil,1
+78,78,LORI WOOD,Rae Bareli,India,1
+79,79,RACHEL BARNES,Kamakura,Japan,1
+80,80,MARILYN ROSS,Ife,Nigeria,1
+81,81,ANDREA HENDERSON,Mahajanga,Madagascar,1
+82,82,KATHRYN COLEMAN,Simferopol,Ukraine,1
+83,83,LOUISE JENKINS,Springs,South Africa,1
+84,84,SARA PERRY,Atlixco,Mexico,1
+85,85,ANNE POWELL,Bradford,United Kingdom,1
+86,86,JACQUELINE LONG,Songkhla,Thailand,1
+87,87,WANDA PATTERSON,Sincelejo,Colombia,1
+88,88,BONNIE HUGHES,Cheju,South Korea,1
+89,89,JULIA FLORES,La Plata,Argentina,1
+90,90,RUBY WASHINGTON,Meixian,China,1
+91,91,LOIS BUTLER,Bandar Seri Begawan,Brunei,1
+92,92,TINA SIMMONS,Goiânia,Brazil,1
+93,93,PHYLLIS FOSTER,Zalantun,China,1
+94,94,NORMA GONZALES,Bislig,Philippines,1
+95,95,PAULA BRYANT,Pathankot,India,1
+96,96,DIANA ALEXANDER,Augusta-Richmond County,United States,1
+97,97,ANNIE RUSSELL,Tete,Mozambique,1
+98,98,LILLIAN GRIFFIN,al-Ayn,United Arab Emirates,1
+99,99,EMILY DIAZ,Kimchon,South Korea,1
+100,100,ROBIN HAYES,Jelets,Russian Federation,1
+101,101,PEGGY MYERS,Abha,Saudi Arabia,1
+102,102,CRYSTAL FORD,Ashdod,Israel,1
+103,103,GLADYS HAMILTON,Ilorin,Nigeria,1
+104,104,RITA GRAHAM,Toulon,France,1
+105,105,DAWN SULLIVAN,Funafuti,Tuvalu,1
+106,106,CONNIE WALLACE,Ivanovo,Russian Federation,1
+107,107,FLORENCE WOODS,Merlo,Argentina,1
+108,108,TRACY COLE,Huixquilucan,Mexico,1
+109,109,EDNA WEST,Klerksdorp,South Africa,1
+110,110,TIFFANY JORDAN,Enshi,China,1
+111,111,CARMEN OWENS,Caracas,Venezuela,1
+112,112,ROSA REYNOLDS,Lancaster,United States,1
+113,113,CINDY FISHER,Cumaná,Venezuela,1
+114,114,GRACE ELLIS,Duisburg,Germany,1
+115,115,WENDY HARRISON,Nezahualcóyotl,Mexico,1
+116,116,VICTORIA GIBSON,Pemalang,Indonesia,1
+117,117,EDITH MCDONALD,Gandhinagar,India,1
+118,118,KIM CRUZ,Grand Prairie,United States,1
+119,119,SHERRY MARSHALL,Shubra al-Khayma,Egypt,1
+120,120,SYLVIA ORTIZ,Dos Quebradas,Colombia,1
+121,121,JOSEPHINE GOMEZ,Etawah,India,1
+122,122,THELMA MURRAY,Lima,Peru,1
+123,123,SHANNON FREEMAN,Varanasi (Benares),India,1
+124,124,SHEILA WELLS,Kütahya,Turkey,0
+125,125,ETHEL WEBB,Boksburg,South Africa,1
+126,126,ELLEN SIMPSON,Poá,Brazil,1
+127,127,ELAINE STEVENS,Smolensk,Russian Federation,1
+128,128,MARJORIE TUCKER,Jastrzebie-Zdrój,Poland,1
+129,129,CARRIE PORTER,Liaocheng,China,1
+130,130,CHARLOTTE HUNTER,Águas Lindas de Goiás,Brazil,1
+131,131,MONICA HICKS,Mukatševe,Ukraine,1
+132,132,ESTHER CRAWFORD,Botshabelo,South Africa,1
+133,133,PAULINE HENRY,Torreón,Mexico,1
+134,134,EMMA BOYD,Qalyub,Egypt,1
+135,135,JUANITA MASON,Pune,India,1
+136,136,ANITA MORALES,Hubli-Dharwad,India,1
+137,137,RHONDA KENNEDY,Apeldoorn,Netherlands,1
+138,138,HAZEL WARREN,Hohhot,China,1
+139,139,AMBER DIXON,Touliu,Taiwan,1
+140,140,EVA RAMOS,Clarksville,United States,1
+141,141,DEBBIE REYES,Fukuyama,Japan,1
+142,142,APRIL BURNS,Dundee,United Kingdom,1
+143,143,LESLIE GORDON,Kilis,Turkey,1
+144,144,CLARA SHAW,Molodetšno,Belarus,1
+145,145,LUCILLE HOLMES,Soshanguve,South Africa,1
+146,146,JAMIE RICE,Sterling Heights,United States,1
+147,147,JOANNE ROBERTSON,Urawa,Japan,1
+148,148,ELEANOR HUNT,Saint-Denis,Réunion,1
+149,149,VALERIE BLACK,Brockton,United States,1
+150,150,DANIELLE DANIELS,Hidalgo,Mexico,1
+151,151,MEGAN PALMER,Laiwu,China,1
+152,152,ALICIA MILLS,Nagaon,India,1
+153,153,SUZANNE NICHOLS,Jakarta,Indonesia,1
+154,154,MICHELE GRANT,Yuncheng,China,1
+155,155,GAIL KNIGHT,Bern,Switzerland,1
+156,156,BERTHA FERGUSON,Ondo,Nigeria,1
+157,157,DARLENE ROSE,Pyongyang,North Korea,1
+158,158,VERONICA STONE,Greensboro,United States,1
+159,159,JILL HAWKINS,Linz,Austria,1
+160,160,ERIN DUNN,Ljubertsy,Russian Federation,1
+161,161,GERALDINE PERKINS,Tel Aviv-Jaffa,Israel,1
+162,162,LAUREN HUDSON,Le Mans,France,1
+163,163,CATHY SPENCER,Kakamigahara,Japan,1
+164,164,JOANN GARDNER,Tarsus,Turkey,1
+165,165,LORRAINE STEPHENS,Hami,China,1
+166,166,LYNN PAYNE,Lilongwe,Malawi,1
+167,167,SALLY PIERCE,Chandrapur,India,1
+168,168,REGINA BERRY,Jinchang,China,1
+169,169,ERICA MATTHEWS,Pingxiang,China,0
+170,170,BEATRICE ARNOLD,Udaipur,India,1
+171,171,DOLORES WAGNER,Ipoh,Malaysia,1
+172,172,BERNICE WILLIS,Batman,Turkey,1
+173,173,AUDREY RAY,Graz,Austria,1
+174,174,YVONNE WATKINS,Ocumare del Tuy,Venezuela,1
+175,175,ANNETTE OLSON,Allappuzha (Alleppey),India,1
+176,176,JUNE CARROLL,Skikda,Algeria,1
+177,177,SAMANTHA DUNCAN,Matamoros,Mexico,1
+178,178,MARION SNYDER,Santa Brbara dOeste,Brazil,1
+179,179,DANA HART,Kirovo-Tšepetsk,Russian Federation,1
+180,180,STACY CUNNINGHAM,Pereira,Colombia,1
+181,181,ANA BRADLEY,Memphis,United States,1
+182,182,RENEE LANE,Compton,United States,1
+183,183,IDA ANDREWS,Luziânia,Brazil,1
+184,184,VIVIAN RUIZ,´s-Hertogenbosch,Netherlands,1
+185,185,ROBERTA HARPER,Shahr-e Kord,Iran,1
+186,186,HOLLY FOX,Haldia,India,1
+187,187,BRITTANY RILEY,Sumy,Ukraine,1
+188,188,MELANIE ARMSTRONG,Bayugan,Philippines,1
+189,189,LORETTA CARPENTER,Oshawa,Canada,1
+190,190,YOLANDA WEAVER,Tabora,Tanzania,1
+191,191,JEANETTE GREENE,Novotšerkassk,Russian Federation,1
+192,192,LAURIE LAWRENCE,Firozabad,India,1
+193,193,KATIE ELLIOTT,Kisumu,Kenya,1
+194,194,KRISTEN CHAVEZ,Hino,Japan,1
+195,195,VANESSA SIMS,Siegen,Germany,1
+196,196,ALMA AUSTIN,Mannheim,Germany,1
+197,197,SUE PETERS,Changzhou,China,1
+198,198,ELSIE KELLEY,Ikerre,Nigeria,1
+199,199,BETH FRANKLIN,Haiphong,Vietnam,1
+200,200,JEANNE LAWSON,Ashgabat,Turkmenistan,1
+201,201,VICKI FIELDS,Witten,Germany,1
+202,202,CARLA GUTIERREZ,Bhusawal,India,1
+203,203,TARA RYAN,Gorontalo,Indonesia,1
+204,204,ROSEMARY SCHMIDT,Usak,Turkey,1
+205,205,EILEEN CARR,Ciudad del Este,Paraguay,1
+206,206,TERRI VASQUEZ,Blumenau,Brazil,1
+207,207,GERTRUDE CASTILLO,Nuuk,Greenland,1
+208,208,LUCY WHEELER,Balurghat,India,1
+209,209,TONYA CHAPMAN,Bhilwara,India,1
+210,210,ELLA OLIVER,Aden,Yemen,1
+211,211,STACEY MONTGOMERY,Fuyu,China,1
+212,212,WILMA RICHARDS,Bellevue,United States,1
+213,213,GINA WILLIAMSON,Taizz,Yemen,1
+214,214,KRISTIN JOHNSTON,Sunnyvale,United States,1
+215,215,JESSIE BANKS,Stara Zagora,Bulgaria,1
+216,216,NATALIE MEYER,Aparecida de Goiânia,Brazil,1
+217,217,AGNES BISHOP,Sambhal,India,1
+218,218,VERA MCCOY,Kabul,Afghanistan,1
+219,219,WILLIE HOWELL,Vicente López,Argentina,1
+220,220,CHARLENE ALVAREZ,Zanzibar,Tanzania,1
+221,221,BESSIE MORRISON,Syrakusa,Italy,1
+222,222,DELORES HANSEN,Jaroslavl,Russian Federation,1
+223,223,MELINDA FERNANDEZ,Mandi Bahauddin,Pakistan,1
+224,224,PEARL GARZA,Jodhpur,India,1
+225,225,ARLENE HARVEY,Ambattur,India,1
+226,226,MAUREEN LITTLE,Asunción,Paraguay,1
+227,227,COLLEEN BURTON,Saarbrücken,Germany,1
+228,228,ALLISON STANLEY,Phnom Penh,Cambodia,1
+229,229,TAMARA NGUYEN,Anápolis,Brazil,1
+230,230,JOY GEORGE,Botosani,Romania,1
+231,231,GEORGIA JACOBS,Uttarpara-Kotrung,India,1
+232,232,CONSTANCE REID,Zaria,Nigeria,1
+233,233,LILLIE KIM,Idfu,Egypt,1
+234,234,CLAUDIA FULLER,Jalib al-Shuyukh,Kuwait,1
+235,235,JACKIE LYNCH,Buenaventura,Colombia,1
+236,236,MARCIA DEAN,Tanza,Philippines,1
+237,237,TANYA GILBERT,Naju,South Korea,1
+238,238,NELLIE GARRETT,Shimoga,India,1
+239,239,MINNIE ROMERO,Ciomas,Indonesia,1
+240,240,MARLENE WELCH,Iwaki,Japan,1
+241,241,HEIDI LARSON,Xi´angfan,China,0
+242,242,GLENDA FRAZIER,Qinhuangdao,China,1
+243,243,LYDIA BURKE,San Miguel de Tucumán,Argentina,1
+244,244,VIOLA HANSON,Lapu-Lapu,Philippines,1
+245,245,COURTNEY DAY,Uijongbu,South Korea,1
+246,246,MARIAN MENDOZA,Maringá,Brazil,1
+247,247,STELLA MORENO,Coacalco de Berriozábal,Mexico,1
+248,248,CAROLINE BOWMAN,Tallahassee,United States,1
+249,249,DORA MEDINA,Tianjin,China,1
+250,250,JO FOWLER,Oyo,Nigeria,1
+251,251,VICKIE BREWER,Halle/Saale,Germany,1
+252,252,MATTIE HOFFMAN,London,United Kingdom,1
+253,253,TERRY CARLSON,Miyakonojo,Japan,1
+254,254,MAXINE SILVA,Poços de Caldas,Brazil,1
+255,255,IRMA PEARSON,Hagonoy,Philippines,1
+256,256,MABEL HOLLAND,Monywa,Myanmar,1
+257,257,MARSHA DOUGLAS,Beira,Mozambique,1
+258,258,MYRTLE FLEMING,Santiago de los Caballeros,Dominican Republic,1
+259,259,LENA JENSEN,Halisahar,India,1
+260,260,CHRISTY VARGAS,Datong,China,1
+261,261,DEANNA BYRD,Tuguegarao,Philippines,1
+262,262,PATSY DAVIDSON,Portoviejo,Ecuador,1
+263,263,HILDA HOPKINS,Mandaluyong,Philippines,1
+264,264,GWENDOLYN MAY,Higashiosaka,Japan,1
+265,265,JENNIE TERRY,Olomouc,Czech Republic,1
+266,266,NORA HERRERA,Salzburg,Austria,1
+267,267,MARGIE WADE,Lengshuijiang,China,1
+268,268,NINA SOTO,Palghat (Palakkad),India,1
+269,269,CASSANDRA WALTERS,Salinas,United States,1
+270,270,LEAH CURTIS,Kalisz,Poland,1
+271,271,PENNY NEAL,Kumbakonam,India,0
+272,272,KAY CALDWELL,Yantai,China,1
+273,273,PRISCILLA LOWE,Salamanca,Mexico,1
+274,274,NAOMI JENNINGS,Karnal,India,1
+275,275,CAROLE BARNETT,Peoria,United States,1
+276,276,BRANDY GRAVES,Warren,United States,1
+277,277,OLGA JIMENEZ,Ogbomosho,Nigeria,1
+278,278,BILLIE HORTON,Inegöl,Turkey,1
+279,279,DIANNE SHELTON,Tabriz,Iran,1
+280,280,TRACEY BARRETT,Owo,Nigeria,1
+281,281,LEONA OBRIEN,Fuzhou,China,1
+282,282,JENNY CASTRO,Ponce,Puerto Rico,1
+283,283,FELICIA SUTTON,Korla,China,1
+284,284,SONIA GREGORY,Benin City,Nigeria,1
+285,285,MIRIAM MCKINNEY,Otsu,Japan,1
+286,286,VELMA LUCAS,Effon-Alaiye,Nigeria,1
+287,287,BECKY MILES,Tambaram,India,1
+288,288,BOBBIE CRAIG,Valle de Santiago,Mexico,1
+289,289,VIOLET RODRIQUEZ,Kowloon and New Kowloon,Hong Kong,1
+290,290,KRISTINA CHAMBERS,Valle de la Pascua,Venezuela,1
+291,291,TONI HOLT,Roanoke,United States,1
+292,292,MISTY LAMBERT,Sharja,United Arab Emirates,1
+293,293,MAE FLETCHER,Donostia-San Sebastián,Spain,1
+294,294,SHELLY WATTS,Dayton,United States,1
+295,295,DAISY BATES,Kolpino,Russian Federation,1
+296,296,RAMONA HALE,Patiala,India,1
+297,297,SHERRI RHODES,Ahmadnagar,India,1
+298,298,ERIKA PENA,Oulu,Finland,1
+299,299,JAMES GANNON,Hiroshima,Japan,1
+300,300,JOHN FARNSWORTH,Parbhani,India,1
+301,301,ROBERT BAUGHMAN,Kaliningrad,Russian Federation,1
+302,302,MICHAEL SILVERMAN,Tiefa,China,1
+303,303,WILLIAM SATTERFIELD,Sanaa,Yemen,1
+304,304,DAVID ROYAL,Callao,Peru,1
+305,305,RICHARD MCCRARY,Arlington,United States,1
+306,306,CHARLES KOWALSKI,Sungai Petani,Malaysia,1
+307,307,JOSEPH JOY,Angra dos Reis,Brazil,1
+308,308,THOMAS GRIGSBY,Kansas City,United States,1
+309,309,CHRISTOPHER GRECO,Brescia,Italy,1
+310,310,DANIEL CABRAL,Ibirité,Brazil,1
+311,311,PAUL TROUT,Kursk,Russian Federation,1
+312,312,MARK RINEHART,Tabuk,Saudi Arabia,1
+313,313,DONALD MAHON,Ezhou,China,1
+314,314,GEORGE LINTON,Sorocaba,Brazil,1
+315,315,KENNETH GOODEN,Bat Yam,Israel,0
+316,316,STEVEN CURLEY,Miraj,India,1
+317,317,EDWARD BAUGH,Tórshavn,Faroe Islands,1
+318,318,BRIAN WYMAN,Bydgoszcz,Poland,1
+319,319,RONALD WEINER,San Felipe del Progreso,Mexico,1
+320,320,ANTHONY SCHWAB,Tafuna,American Samoa,1
+321,321,KEVIN SCHULER,Birgunj,Nepal,1
+322,322,JASON MORRISSEY,Bahía Blanca,Argentina,1
+323,323,MATTHEW MAHAN,Cuautla,Mexico,1
+324,324,GARY COY,Yuzhou,China,1
+325,325,TIMOTHY BUNN,Brasília,Brazil,1
+326,326,JOSE ANDREW,Kingstown,Saint Vincent and the Grenadines,1
+327,327,LARRY THRASHER,Adana,Turkey,1
+328,328,JEFFREY SPEAR,Ciparay,Indonesia,1
+329,329,FRANK WAGGONER,Jamalpur,Bangladesh,1
+330,330,SCOTT SHELLEY,Aurora,United States,1
+331,331,ERIC ROBERT,Santa Fé,Argentina,1
+332,332,STEPHEN QUALLS,Dhaka,Bangladesh,1
+333,333,ANDREW PURDY,Baku,Azerbaijan,1
+334,334,RAYMOND MCWHORTER,Sumqayit,Azerbaijan,1
+335,335,GREGORY MAULDIN,Sousse,Tunisia,1
+336,336,JOSHUA MARK,Rampur,India,1
+337,337,JERRY JORDON,Onomichi,Japan,1
+338,338,DENNIS GILMAN,Paarl,South Africa,1
+339,339,WALTER PERRYMAN,Xinxiang,China,1
+340,340,PATRICK NEWSOM,Hanoi,Vietnam,1
+341,341,PETER MENARD,Ede,Netherlands,1
+342,342,HAROLD MARTINO,Boa Vista,Brazil,1
+343,343,DOUGLAS GRAF,Mexicali,Mexico,1
+344,344,HENRY BILLINGSLEY,Nuku´alofa,Tonga,1
+345,345,CARL ARTIS,San Lorenzo,Paraguay,1
+346,346,ARTHUR SIMPKINS,Maikop,Russian Federation,1
+347,347,RYAN SALISBURY,Daugavpils,Latvia,1
+348,348,ROGER QUINTANILLA,Hsichuh,Taiwan,1
+349,349,JOE GILLILAND,Imus,Philippines,1
+350,350,JUAN FRALEY,Tšeboksary,Russian Federation,1
+351,351,JACK FOUST,Zeleznogorsk,Russian Federation,1
+352,352,ALBERT CROUSE,Bamenda,Cameroon,1
+353,353,JONATHAN SCARBOROUGH,Pachuca de Soto,Mexico,1
+354,354,JUSTIN NGO,Santo André,Brazil,1
+355,355,TERRY GRISSOM,Matsue,Japan,1
+356,356,GERALD FULTZ,Satna,India,1
+357,357,KEITH RICO,Bratislava,Slovakia,1
+358,358,SAMUEL MARLOW,Ranchi,India,1
+359,359,WILLIE MARKHAM,Almirante Brown,Argentina,1
+360,360,RALPH MADRIGAL,Arecibo,Puerto Rico,1
+361,361,LAWRENCE LAWTON,Yaoundé,Cameroon,1
+362,362,NICHOLAS BARFIELD,Belém,Brazil,1
+363,363,ROY WHITING,Nyeri,Kenya,1
+364,364,BENJAMIN VARNEY,Guadalajara,Mexico,1
+365,365,BRUCE SCHWARZ,Okinawa,Japan,1
+366,366,BRANDON HUEY,Balikesir,Turkey,1
+367,367,ADAM GOOCH,Adoni,India,1
+368,368,HARRY ARCE,Najafabad,Iran,0
+369,369,FRED WHEAT,Juárez,Mexico,1
+370,370,WAYNE TRUONG,Gulbarga,India,1
+371,371,BILLY POULIN,Cabuyao,Philippines,1
+372,372,STEVE MACKENZIE,Probolinggo,Indonesia,1
+373,373,LOUIS LEONE,Tanauan,Philippines,1
+374,374,JEREMY HURTADO,Vitória de Santo Antão,Brazil,1
+375,375,AARON SELBY,Mwene-Ditu,"Congo, The Democratic Republic of the",1
+376,376,RANDY GAITHER,Kurgan,Russian Federation,1
+377,377,HOWARD FORTNER,Kermanshah,Iran,1
+378,378,EUGENE CULPEPPER,Shenzhen,China,1
+379,379,CARLOS COUGHLIN,Bhavnagar,India,1
+380,380,RUSSELL BRINSON,Tychy,Poland,1
+381,381,BOBBY BOUDREAU,South Hill,Anguilla,1
+382,382,VICTOR BARKLEY,Manchester,United States,1
+383,383,MARTIN BALES,Namibe,Angola,1
+384,384,ERNEST STEPP,Huai´an,China,1
+385,385,PHILLIP HOLM,Tama,Japan,1
+386,386,TODD TAN,Kamjanets-Podilskyi,Ukraine,1
+387,387,JESSE SCHILLING,Lubumbashi,"Congo, The Democratic Republic of the",1
+388,388,CRAIG MORRELL,Cavite,Philippines,1
+389,389,ALAN KAHN,Emeishan,China,1
+390,390,SHAWN HEATON,Nakhon Sawan,Thailand,1
+391,391,CLARENCE GAMEZ,Izumisano,Japan,1
+392,392,SEAN DOUGLASS,Addis Abeba,Ethiopia,1
+393,393,PHILIP CAUSEY,Korolev,Russian Federation,1
+394,394,CHRIS BROTHERS,Gijón,Spain,1
+395,395,JOHNNY TURPIN,al-Qadarif,Sudan,1
+396,396,EARL SHANKS,Iwatsuki,Japan,1
+397,397,JIMMY SCHRADER,Atšinsk,Russian Federation,1
+398,398,ANTONIO MEEK,Bagé,Brazil,1
+399,399,DANNY ISOM,Okara,Pakistan,1
+400,400,BRYAN HARDISON,Dallas,United States,1
+401,401,TONY CARRANZA,Koriyama,Japan,1
+402,402,LUIS YANEZ,Brest,France,1
+403,403,MIKE WAY,Valparai,India,1
+404,404,STANLEY SCROGGINS,Omiya,Japan,1
+405,405,LEONARD SCHOFIELD,Tandil,Argentina,1
+406,406,NATHAN RUNYON,Charlotte Amalie,"Virgin Islands, U.S.",0
+407,407,DALE RATCLIFF,Rustenburg,South Africa,1
+408,408,MANUEL MURRELL,Jaffna,Sri Lanka,1
+409,409,RODNEY MOELLER,Deba Habe,Nigeria,1
+410,410,CURTIS IRBY,Richmond Hill,Canada,1
+411,411,NORMAN CURRIER,Cianjur,Indonesia,1
+412,412,ALLEN BUTTERFIELD,Hoshiarpur,India,1
+413,413,MARVIN YEE,Berhampore (Baharampur),India,1
+414,414,VINCENT RALSTON,Allende,Mexico,1
+415,415,GLENN PULLEN,Amersfoort,Netherlands,1
+416,416,JEFFERY PINSON,Dadu,Pakistan,1
+417,417,TRAVIS ESTEP,al-Qatif,Saudi Arabia,1
+418,418,JEFF EAST,San Felipe de Puerto Plata,Dominican Republic,1
+419,419,CHAD CARBONE,Katihar,India,1
+420,420,JACOB LANCE,El Monte,United States,1
+421,421,LEE HAWKS,Pudukkottai,India,1
+422,422,MELVIN ELLINGTON,Laohekou,China,1
+423,423,ALFRED CASILLAS,Sawhaj,Egypt,1
+424,424,KYLE SPURLOCK,Shanwei,China,1
+425,425,FRANCIS SIKES,San Juan Bautista Tuxtepec,Mexico,1
+426,426,BRADLEY MOTLEY,Purnea (Purnia),India,1
+427,427,JESUS MCCARTNEY,Guarujá,Brazil,1
+428,428,HERBERT KRUGER,Syktyvkar,Russian Federation,1
+429,429,FREDERICK ISBELL,Tsuyama,Japan,1
+430,430,RAY HOULE,Dzerzinsk,Russian Federation,1
+431,431,JOEL FRANCISCO,Sucre,Bolivia,1
+432,432,EDWIN BURK,Newcastle,South Africa,1
+433,433,DON BONE,Naçala-Porto,Mozambique,1
+434,434,EDDIE TOMLIN,Ozamis,Philippines,1
+435,435,RICKY SHELBY,Junan,China,1
+436,436,TROY QUIGLEY,Vancouver,Canada,1
+437,437,RANDALL NEUMANN,La Romana,Dominican Republic,1
+438,438,BARRY LOVELACE,Kitwe,Zambia,1
+439,439,ALEXANDER FENNELL,Bergamo,Italy,1
+440,440,BERNARD COLBY,Dhule (Dhulia),India,1
+441,441,MARIO CHEATHAM,Batna,Algeria,1
+442,442,LEROY BUSTAMANTE,Tongliao,China,1
+443,443,FRANCISCO SKIDMORE,São Leopoldo,Brazil,1
+444,444,MARCUS HIDALGO,Tartu,Estonia,1
+445,445,MICHEAL FORMAN,Escobar,Argentina,1
+446,446,THEODORE CULP,Uluberia,India,0
+447,447,CLIFFORD BOWENS,Nabereznyje Tšelny,Russian Federation,1
+448,448,MIGUEL BETANCOURT,Erlangen,Germany,1
+449,449,OSCAR AQUINO,Sirjan,Iran,1
+450,450,JAY ROBB,Surakarta,Indonesia,1
+451,451,JIM REA,El Fuerte,Mexico,1
+452,452,TOM MILNER,Abu Dhabi,United Arab Emirates,1
+453,453,CALVIN MARTEL,Maracaíbo,Venezuela,1
+454,454,ALEX GRESHAM,Uruapan,Mexico,1
+455,455,JON WILES,El Alto,Bolivia,1
+456,456,RONNIE RICKETTS,Ziguinchor,Senegal,1
+457,457,BILL GAVIN,Rockford,United States,1
+458,458,LLOYD DOWD,Tegal,Indonesia,1
+459,459,TOMMY COLLAZO,Qomsheh,Iran,1
+460,460,LEON BOSTIC,Florencia,Colombia,1
+461,461,DEREK BLAKELY,Gingoog,Philippines,1
+462,462,WARREN SHERROD,Usolje-Sibirskoje,Russian Federation,1
+463,463,DARRELL POWER,Halifax,Canada,1
+464,464,JEROME KENYON,Rancagua,Chile,1
+465,465,FLOYD GANDY,Zapopan,Mexico,1
+466,466,LEO EBERT,Dongying,China,1
+467,467,ALVIN DELOACH,Cuauhtémoc,Mexico,1
+468,468,TIM CARY,Bijapur,India,1
+469,469,WESLEY BULL,Ourense (Orense),Spain,1
+470,470,GORDON ALLARD,Hodeida,Yemen,1
+471,471,DEAN SAUER,Johannesburg,South Africa,1
+472,472,GREG ROBINS,Nam Dinh,Vietnam,1
+473,473,JORGE OLIVARES,Lhokseumawe,Indonesia,1
+474,474,DUSTIN GILLETTE,Emmen,Netherlands,1
+475,475,PEDRO CHESTNUT,Šostka,Ukraine,1
+476,476,DERRICK BOURQUE,Gatineau,Canada,1
+477,477,DAN PAINE,Stockport,United Kingdom,1
+478,478,LEWIS LYMAN,Ashqelon,Israel,1
+479,479,ZACHARY HITE,Akron,United States,1
+480,480,COREY HAUSER,Gaziantep,Turkey,1
+481,481,HERMAN DEVORE,Mwanza,Tanzania,1
+482,482,MAURICE CRAWLEY,Coatzacoalcos,Mexico,0
+483,483,VERNON CHAPA,Denizli,Turkey,1
+484,484,ROBERTO VU,Yinchuan,China,1
+485,485,CLYDE TOBIAS,Shaoguan,China,1
+486,486,GLEN TALBERT,Acuña,Mexico,1
+487,487,HECTOR POINDEXTER,Pjatigorsk,Russian Federation,1
+488,488,SHANE MILLARD,La Paz,Mexico,1
+489,489,RICARDO MEADOR,Okayama,Japan,1
+490,490,SAM MCDUFFIE,Sogamoso,Colombia,1
+491,491,RICK MATTOX,Mit Ghamr,Egypt,1
+492,492,LESTER KRAUS,Kanchrapara,India,1
+493,493,BRENT HARKINS,Sultanbeyli,Turkey,1
+494,494,RAMON CHOATE,Ríobamba,Ecuador,1
+495,495,CHARLIE BESS,Baiyin,China,1
+496,496,TYLER WREN,Rizhao,China,1
+497,497,GILBERT SLEDGE,York,United Kingdom,1
+498,498,GENE SANBORN,Salala,Oman,1
+499,499,MARC OUTLAW,Brindisi,Italy,1
+500,500,REGINALD KINDER,Madiun,Indonesia,1
+501,501,RUBEN GEARY,Lublin,Poland,1
+502,502,BRETT CORNWELL,Siliguri (Shiliguri),India,1
+503,503,ANGEL BARCLAY,Ueda,Japan,1
+504,504,NATHANIEL ADAM,Joliet,United States,1
+505,505,RAFAEL ABNEY,Talavera,Philippines,1
+506,506,LESLIE SEWARD,Pontianak,Indonesia,1
+507,507,EDGAR RHOADS,Eskisehir,Turkey,1
+508,508,MILTON HOWLAND,Vijayawada,India,1
+509,509,RAUL FORTIER,Chapra,India,1
+510,510,BEN EASTER,Kamyšin,Russian Federation,0
+511,511,CHESTER BENNER,Suihua,China,1
+512,512,CECIL VINES,London,United Kingdom,1
+513,513,DUANE TUBBS,Yangor,Nauru,1
+514,514,FRANKLIN TROUTMAN,Zaoyang,China,1
+515,515,ANDRE RAPP,Coquimbo,Chile,1
+516,516,ELMER NOE,Battambang,Cambodia,1
+517,517,BRAD MCCURDY,Chungho,Taiwan,1
+518,518,GABRIEL HARDER,Sivas,Turkey,1
+519,519,RON DELUCA,Isesaki,Japan,1
+520,520,MITCHELL WESTMORELAND,Nha Trang,Vietnam,1
+521,521,ROLAND SOUTH,Yingkou,China,1
+522,522,ARNOLD HAVENS,Santa Rosa,Philippines,1
+523,523,HARVEY GUAJARDO,Vinh,Vietnam,1
+524,524,JARED ELY,Purwakarta,Indonesia,1
+525,525,ADRIAN CLARY,Udine,Italy,1
+526,526,KARL SEAL,Cape Coral,United States,1
+527,527,CORY MEEHAN,Mogiljov,Belarus,1
+528,528,CLAUDE HERZOG,Benguela,Angola,1
+529,529,ERIK GUILLEN,Bhimavaram,India,1
+530,530,DARRYL ASHCRAFT,Ezeiza,Argentina,1
+531,531,JAMIE WAUGH,Kuwana,Japan,1
+532,532,NEIL RENNER,Cam Ranh,Vietnam,1
+533,533,JESSIE MILAM,Binzhou,China,1
+534,534,CHRISTIAN JUNG,Amroha,India,0
+535,535,JAVIER ELROD,NDjamna,Chad,1
+536,536,FERNANDO CHURCHILL,Tonghae,South Korea,1
+537,537,CLINTON BUFORD,Aurora,United States,1
+538,538,TED BREAUX,Baicheng,China,1
+539,539,MATHEW BOLIN,Valencia,Venezuela,1
+540,540,TYRONE ASHER,Ruse,Bulgaria,1
+541,541,DARREN WINDHAM,Livorno,Italy,1
+542,542,LONNIE TIRADO,Pangkal Pinang,Indonesia,1
+543,543,LANCE PEMBERTON,Beni-Mellal,Morocco,1
+544,544,CODY NOLEN,São Bernardo do Campo,Brazil,1
+545,545,JULIO NOLAND,Konotop,Ukraine,1
+546,546,KELLY KNOTT,Sanya,China,1
+547,547,KURT EMMONS,Kanazawa,Japan,1
+548,548,ALLAN CORNISH,Tarlac,Philippines,1
+549,549,NELSON CHRISTENSON,Santiago de Compostela,Spain,1
+550,550,GUY BROWNLEE,Zhoushan,China,1
+551,551,CLAYTON BARBEE,Alvorada,Brazil,1
+552,552,HUGH WALDROP,Haining,China,1
+553,553,MAX PITT,Novi Sad,Yugoslavia,1
+554,554,DWAYNE OLVERA,Rajkot,India,1
+555,555,DWIGHT LOMBARDI,Chatsworth,South Africa,1
+556,556,ARMANDO GRUBER,Southport,United Kingdom,1
+557,557,FELIX GAFFNEY,Vilnius,Lithuania,1
+558,558,JIMMIE EGGLESTON,Wroclaw,Poland,0
+559,559,EVERETT BANDA,Bilbays,Egypt,1
+560,560,JORDAN ARCHULETA,Avellaneda,Argentina,1
+561,561,IAN STILL,Garland,United States,1
+562,562,WALLACE SLONE,Sokoto,Nigeria,1
+563,563,KEN PREWITT,Bucuresti,Romania,1
+564,564,BOB PFEIFFER,Xintai,China,1
+565,565,JAIME NETTLES,Huánuco,Peru,1
+566,566,CASEY MENA,Tokat,Turkey,1
+567,567,ALFREDO MCADAMS,Serpuhov,Russian Federation,1
+568,568,ALBERTO HENNING,Barcelona,Venezuela,1
+569,569,DAVE GARDINER,Leshan,China,1
+570,570,IVAN CROMWELL,Monclova,Mexico,1
+571,571,JOHNNIE CHISHOLM,Plock,Poland,1
+572,572,SIDNEY BURLESON,Czestochowa,Poland,1
+573,573,BYRON BOX,Zhezqazghan,Kazakstan,1
+574,574,JULIAN VEST,Akishima,Japan,1
+575,575,ISAAC OGLESBY,Cuernavaca,Mexico,1
+576,576,MORRIS MCCARTER,Fengshan,Taiwan,1
+577,577,CLIFTON MALCOLM,Tanshui,Taiwan,1
+578,578,WILLARD LUMPKIN,Carmen,Mexico,1
+579,579,DARYL LARUE,Mosul,Iraq,1
+580,580,ROSS GREY,Iligan,Philippines,1
+581,581,VIRGIL WOFFORD,José Azueta,Mexico,1
+582,582,ANDY VANHORN,Huejutla de Reyes,Mexico,1
+583,583,MARSHALL THORN,Southampton,United Kingdom,1
+584,584,SALVADOR TEEL,Banjul,Gambia,1
+585,585,PERRY SWAFFORD,Quilmes,Argentina,1
+586,586,KIRK STCLAIR,Tsaotun,Taiwan,1
+587,587,SERGIO STANFIELD,Celaya,Mexico,1
+588,588,MARION OCAMPO,Weifang,China,1
+589,589,TRACY HERRMANN,Loja,Ecuador,1
+590,590,SETH HANNON,al-Manama,Bahrain,1
+591,591,KENT ARSENAULT,Juiz de Fora,Brazil,1
+592,592,TERRANCE ROUSH,Székesfehérvár,Hungary,0
+593,593,RENE MCALISTER,Garden Grove,United States,1
+594,594,EDUARDO HIATT,Jining,China,1
+595,595,TERRENCE GUNDERSON,Jinzhou,China,1
+596,596,ENRIQUE FORSYTHE,Patras,Greece,1
+597,597,FREDDIE DUGGAN,Sullana,Peru,1
+598,598,WADE DELVALLE,Lausanne,Switzerland,1
+599,599,AUSTIN CINTRON,Tieli,China,1
